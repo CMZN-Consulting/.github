@@ -66,4 +66,4 @@ done yet.
 
 ## ⚖️ License
 
-Proprietary unless a repository says otherwise. © CMZN LTD. All rights reserved.
+This organization profile’s original writing is available under CC BY 4.0. Other CMZN projects are proprietary unless their own repositories grant a license. © CMZN LTD. [Profile license and attribution](https://github.com/CMZN-Consulting/.github/blob/main/LICENSE.md)

@@ -26,6 +26,9 @@
 
 # ── Repo meta ────────────────────────────
 !.gitignore
+!.gitattributes
+!LICENSES/CC-BY-4.0.txt
+!LICENSES/MIT.txt
 !bun.lock
 
 # ── Never ────────────────────────────────
