@@ -5,77 +5,17 @@
     "": {
       "name": "cmzn-consulting-github",
       "devDependencies": {
-        "prettier": "^3",
-        "prettier-plugin-sh": "^0",
+        "@cmzn-consulting/formatter": "github:CMZN-Consulting/formatter#v0.2.0",
       },
     },
   },
   "packages": {
-    "@reteps/dockerfmt": [
-      "@reteps/dockerfmt@0.5.4",
-      "",
-      {
-        "optionalDependencies": {
-          "@reteps/dockerfmt-darwin-arm64": "0.5.4",
-          "@reteps/dockerfmt-darwin-x64": "0.5.4",
-          "@reteps/dockerfmt-linux-arm64": "0.5.4",
-          "@reteps/dockerfmt-linux-x64": "0.5.4",
-        },
-        "bin": { "dockerfmt": "dist/launcher.js" },
-      },
-      "sha512-HEGgXVVOb+JtGUSSzXl/XPKFIZjMDTUoHarCjaQdkY+cb5M9K/O3b5xm+x0IPIk3SfHurbc0bSgcFsQlzjitxA==",
-    ],
+    "@astral-sh/ruff-wasm-nodejs": ["@astral-sh/ruff-wasm-nodejs@0.17.6", "", {}, "sha512-gnDU+2SCeO86bgtpn0Hk2xegQS8xztuF7TbLI2obGimoJ/GK5gKfaFbseEFga+Dn+SNf4yLCB2+Plvhj8/o8iA=="],
 
-    "@reteps/dockerfmt-darwin-arm64": [
-      "@reteps/dockerfmt-darwin-arm64@0.5.4",
-      "",
-      { "os": "darwin", "cpu": "arm64" },
-      "sha512-urMqV+dQyvVI8/WrXwClX9e1PEyS35wFdwJjpZYmL09AkV4Io5U1oam8UBKK7jZk0+YsdF88ay6e86Kn6DIyQg==",
-    ],
+    "@cmzn-consulting/formatter": ["@cmzn-consulting/formatter@github:CMZN-Consulting/formatter#2b8dfd9", { "dependencies": { "@astral-sh/ruff-wasm-nodejs": "0.17.6", "prettier": "3.10.1", "sh-syntax": "0.8.7" }, "bin": { "formatter": "bin/formatter" } }, "CMZN-Consulting-formatter-2b8dfd9", "sha512-otDcapMHYnslmRY906VqzypgU3aRHlw51T/KgQTv8BhmcchtywBrN1D9RndQDN7SX7Wo4c0xw/05spSG4hqvsg=="],
 
-    "@reteps/dockerfmt-darwin-x64": [
-      "@reteps/dockerfmt-darwin-x64@0.5.4",
-      "",
-      { "os": "darwin", "cpu": "x64" },
-      "sha512-fJORy6DFxbgDiMqxpLTPZlb5KUY0Vq0iR4NGnyKnuYZ9LdZUS508DK2kt/AJ87/jIKNV1qRG0JXG1Tc6xdvWjw==",
-    ],
+    "prettier": ["prettier@3.10.1", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg=="],
 
-    "@reteps/dockerfmt-linux-arm64": [
-      "@reteps/dockerfmt-linux-arm64@0.5.4",
-      "",
-      { "os": "linux", "cpu": "arm64" },
-      "sha512-6pVakO06eXtDuvxy1Dnjs/gQyUoGGycle8PRSt5IFRwLi/AVaOQwfkfmW0WP8VH9wNUeti6BfJ3ksTn2G+XMxg==",
-    ],
-
-    "@reteps/dockerfmt-linux-x64": [
-      "@reteps/dockerfmt-linux-x64@0.5.4",
-      "",
-      { "os": "linux", "cpu": "x64" },
-      "sha512-OD6SIlUV1D4TgJoTui3FMBAZsGbTSPYsiT0BKhD6jMUcJb3GpFTa7dY9rL8rP9FUqfL7OTHVUGUOL4Rh64Olog==",
-    ],
-
-    "prettier": [
-      "prettier@3.9.9",
-      "",
-      { "bin": { "prettier": "bin/prettier.cjs" } },
-      "sha512-Z/CJHIkdujO/OtN7nXUii0Rf3VT5SRuhjBA82Xvu2XhBUgX3nhP67T0LHceBdQLex7OOFGTox+Q5Yg8Jk2Qivg==",
-    ],
-
-    "prettier-plugin-sh": [
-      "prettier-plugin-sh@0.20.2",
-      "",
-      {
-        "dependencies": { "@reteps/dockerfmt": "^0.5.4", "sh-syntax": "^0.7.0" },
-        "peerDependencies": { "prettier": "^3.6.0" },
-      },
-      "sha512-4QVyY7Vav0f5i6AVa80SFwUJXaWsAv9t0yUZIivwI0ucxTei6Jwhso/khWqaKDj4QGdwjP2py1nxQrDUeZ0jyQ==",
-    ],
-
-    "sh-syntax": [
-      "sh-syntax@0.7.0",
-      "",
-      {},
-      "sha512-sgMyAxpHiGgAaNg+gD3ad41vha24CzIjjghD4mdiON1lUafZPLJNYknyjcXmU4geilPstd69zCKkpccY0YvajA==",
-    ],
-  },
+    "sh-syntax": ["sh-syntax@0.8.7", "", {}, "sha512-zaJUdXFCbDFgtREm3KiqvX3dBlngGY0tumPzHvC5RqX67UuaBLIIZqb16MCbYLGyk5rPYrM+5FlghF+w6WdVUw=="],
+  }
 }

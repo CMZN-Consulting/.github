@@ -37,10 +37,11 @@ The interesting pieces stay closed. What we can strip of alpha, we publish.
 
 ## 📦 Open source
 
-Selected internals, MIT licensed — alpha-neutralized, trade secrets redacted —
-so the claimed expertise is inspectable.
+We publish selected internals so others can inspect and use them. Each repository carries its license and third-party notices.
 
 - **[typify](https://github.com/CMZN-Consulting/typify)**: A small self-declaring language for declaring languages.
+- **[tmux-workplace](https://github.com/CMZN-Consulting/tmux-workplace)**: Builds and runs terminal workplaces from Typify site plans (Apache-2.0).
+- **[formatter](https://github.com/CMZN-Consulting/formatter)**: Checks and formats tracked source files across our repositories.
 - **[black76-zig](https://github.com/CMZN-Consulting/black76-zig)**: Black-76 option pricer in Zig.
 
 ## 🌱 Raising
