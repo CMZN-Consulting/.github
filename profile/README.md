@@ -2,6 +2,10 @@
 
 **Proprietary trading.** Crypto derivatives. Volatility.
 
+**AI alignment research.** Raising a language model without changing its weights.
+
+**Open source.** A language for declaring languages. Terminal workplaces built from it.
+
 Long gamma: the world moves more than the smile prepaid. One options book.
 Automation hedges the residual and quotes a synthetic market around the same
 underlyings. Models, risk, and the software that carries them are built here.
