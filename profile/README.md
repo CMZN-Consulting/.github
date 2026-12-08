@@ -55,8 +55,9 @@ We publish selected internals so others can inspect and use them. Each repositor
 
 A second line of work, funded by the desk: raising a language model without
 changing its weights. The white paper, a Lean 4 root proof (`0 sorry`), and
-a Haskell replay harness are public. The demonstration with a live model and
-the yellow paper are not done yet.
+the source of a Haskell replay harness (which builds only with four private
+sibling repositories) are public. The demonstration with a live model and the
+yellow paper (the white paper's formal companion) are not done yet.
 
 - **[raising](https://github.com/CMZN-Consulting/raising)**: the white paper (_Intelligence and Its Existence: The Need for Persistence, Remembering, Control, and Purpose_), Lean 4 root proof (`0 sorry`), Haskell replay demonstration, and a link to the preregistered [WH5R9](https://doi.org/10.17605/OSF.IO/WH5R9) study on OSF (MIT; paper CC BY 4.0).
 - **[base-model-harness](https://github.com/CMZN-Consulting/base-model-harness)**: Bun and TypeScript harness for running a base model against a local `llama.cpp` server with an append-only, hash-chained record (Apache-2.0).
