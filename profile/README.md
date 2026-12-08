@@ -68,6 +68,8 @@ the yellow paper are not done yet.
 
 ## 🧰 Stack
 
+Proprietary trading desk stack (closed source):
+
 |     | Layer       | Languages               | Runtimes      |
 | --- | ----------- | ----------------------- | ------------- |
 | ⚙️  | Execution   | TypeScript, Zig         | Bun           |
@@ -75,6 +77,8 @@ the yellow paper are not done yet.
 | 🧮  | Kernels     | Haskell                 | n/a           |
 | 🔬  | Research    | Python, Erlang, Haskell | CPython, BEAM |
 | 🖥️  | Operator UI | TypeScript, Svelte      | Bun, Browser  |
+
+Public repositories and websites also use Racket, Lean 4, Typify, TypeScript (Bun and Solid), Zig, Haskell, Python, and POSIX shell / Bash.
 
 ## ⚖️ License
 
