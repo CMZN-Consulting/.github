@@ -56,7 +56,9 @@ We publish selected internals so others can inspect and use them. Each repositor
 A second line of work, funded by the desk: raising a language model without
 changing its weights. The white paper, a Lean 4 root proof (`0 sorry`), and
 the source of a Haskell replay harness (which builds only with four private
-sibling repositories) are public. The demonstration with a live model and the
+sibling repositories) are public. Raising's [Lean proof](https://github.com/CMZN-Consulting/raising/blob/8443d4a1935ae0e213a5f80d664564e98d1b4289/Raising/OuterFrame.lean)
+shows that an implementation satisfying a declaration keeps its constraints
+when run in a frame meeting the theorem's assumptions. The demonstration with a live model and the
 yellow paper (the white paper's formal companion) are not done yet.
 
 - **[raising](https://github.com/CMZN-Consulting/raising)**: the white paper (_Intelligence and Its Existence: The Need for Persistence, Remembering, Control, and Purpose_), Lean 4 root proof (`0 sorry`), Haskell replay demonstration, and a link to the preregistered [WH5R9](https://doi.org/10.17605/OSF.IO/WH5R9) study on OSF (MIT; paper CC BY 4.0).
