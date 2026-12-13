@@ -1,88 +1,39 @@
-# ⚡ CMZN Consulting
+# CMZN Consulting
 
-**Proprietary trading.** Crypto derivatives. Volatility.
+We run a proprietary volatility desk in crypto derivatives. The desk funds [Raising](https://github.com/CMZN-Consulting/raising), our research into cooperation with language models whose weights stay fixed.
 
-**AI alignment research.** Raising a language model without changing its weights.
+[A. Arda Uzan](https://github.com/ardauzan) is our **Volatility Desk Lead** and **Director of R&D**.
 
-**Open source.** A language for declaring languages. Terminal workplaces built from it.
+## Open-source tools
 
-Long gamma: the world moves more than the smile prepaid. One options book.
-Automation hedges the residual and quotes a synthetic market around the same
-underlyings. Models, risk, and the software that carries them are built here.
+| Project                                                                     | What you can do                                                                                                                                                                                                           |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Diagonal](https://github.com/CMZN-Consulting/antigravity-diagonal)         | Assign Gemini models to plan, review and implement a change in Google Antigravity. [Follow a recorded run](https://github.com/CMZN-Consulting/antigravity-diagonal/blob/main/examples/2026-12-12-tinyroute-audit/RUN.md). |
+| [Typify](https://typify.science)                                            | Define a language, check documents and export a grammar for constrained generation. [Try the catalog example](https://github.com/CMZN-Consulting/typify#check-a-catalog).                                                 |
+| [Tmux Workplace](https://github.com/CMZN-Consulting/tmux-workplace)         | Build a terminal workspace from a Typify plan. Give people and agents separate seats and mailboxes. [Start with Foundation](https://github.com/CMZN-Consulting/tmux-workplace-foundation).                                |
+| [Brainstorm Matrix](https://github.com/CMZN-Consulting/brainstorm-matrix)   | Give seven Claude Code sessions a brief and have them develop and check proposals.                                                                                                                                        |
+| [Simulation Matrix](https://github.com/CMZN-Consulting/simulation-matrix)   | Collect independent answers before discussion and preserve disagreements in the final report.                                                                                                                             |
+| [Base Model Harness](https://github.com/CMZN-Consulting/base-model-harness) | Run a base model against a local `llama.cpp` server and keep a hash-chained record of turns.                                                                                                                              |
+| [Formatter](https://github.com/CMZN-Consulting/formatter)                   | Format tracked files across languages and run the same checks in CI.                                                                                                                                                      |
 
-```text
-📚  desk options book
-          │
-          ├── ⚡ automated hedge
-          └── 📈 synthetic quotes
-                    │
-                    ▼
-             🎯 execution venue
-```
+Both Matrix projects run independently. You can also [install them side by side](https://github.com/CMZN-Consulting/tmux-workplace-foundation/blob/main/examples/matrix-offices.md) in one [Tmux Workplace](https://tmux-workplace.com).
 
-## 📈 Desk
+## Volatility desk
 
-|     | What                                                                                                                                            |
-| --- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| 📚  | One options inventory. Automation does not trade options; it harvests the book.                                                                 |
-| ⚡  | Hedge the residual delta. Quote a synthetic market around the same underlyings.                                                                 |
-| 💰  | P&L is realised volatility beating implied, spread capture, and tail capture; maker rebates when eligible — not a directional call on the coin. |
+We manage one crypto options book. Our software hedges the book’s residual delta and quotes synthetic markets on the same underlying assets. The desk builds its own pricing models, risk systems and execution software.
 
-## 🛠️ In-house
+Our public [Black-76 pricer](https://github.com/CMZN-Consulting/black76-zig) shows how we test numerical changes. A replacement math function can agree to six decimal places and still change a price. We compare every output bit against 3,516 reference cases.
 
-Nothing in the critical path is rented. Execution is stateless; durable state
-and an append-only integrity log live beside it. Research advises; it does not
-place orders. The operator surface is read-only.
+## AI alignment research
 
-## 🧪 Research
+**Can a model recognize a valid answer and still write an invalid one?** [Arda’s preregistered study](https://doi.org/10.17605/OSF.IO/WH5R9) compares five matched pairs of base and post-trained models on rules expressed in Typify.
 
-Vol surfaces, native pricing kernels, evolutionary calibration, typed ledgers.
-The interesting pieces stay closed. What we can strip of alpha, we publish.
+**Can cooperation persist without changing the model’s weights?** [Raising](https://github.com/CMZN-Consulting/raising) explores what happens when a model can read a history of who did what and can decline an assignment. The [position paper](https://github.com/CMZN-Consulting/raising/blob/main/docs/paper/WhitePaper.md) sets out the hypotheses.
 
-## 📦 Open source
+The [Lean 4 proof](https://github.com/CMZN-Consulting/raising/blob/main/Raising/OuterFrame.lean) establishes a narrower result. If an implementation starts within its declared constraints and each permitted step preserves them, they hold after any number of steps. Whether models cooperate is an empirical question.
 
-We publish selected internals so others can inspect and use them. Each repository carries its license and third-party notices.
+[Manifesto](https://github.com/CMZN-Consulting/manifesto) · [Discuss the research or tools](https://github.com/orgs/CMZN-Consulting/discussions)
 
-- **[typify](https://github.com/CMZN-Consulting/typify)**: A small self-declaring language for declaring languages (MIT).
-- **[tmux-workplace](https://github.com/CMZN-Consulting/tmux-workplace)**: Builds and runs terminal workplaces from Typify site plans (Apache-2.0).
-- **[tmux-workplace-foundation](https://github.com/CMZN-Consulting/tmux-workplace-foundation)**: Two-server tmux workplace starter site built with Tmux Workplace (Apache-2.0).
-- **[formatter](https://github.com/CMZN-Consulting/formatter)**: Checks and formats tracked source files across our repositories (MIT).
-- **[black76-zig](https://github.com/CMZN-Consulting/black76-zig)**: Black-76 option pricer in Zig (MIT).
-- **[brainstorm-matrix](https://github.com/CMZN-Consulting/brainstorm-matrix)**: Seven-seat Claude Code brainstorming room in tmux panes, also exportable as a Tmux Workplace office (MIT).
-- **[simulation-matrix](https://github.com/CMZN-Consulting/simulation-matrix)**: Multi-session evaluation protocol and tools, also exportable as a Tmux Workplace office (MIT).
+## License
 
-## 🌱 Raising
-
-A second line of work, funded by the desk: raising a language model without
-changing its weights. The white paper, a Lean 4 root proof (`0 sorry`), and
-the source of a Haskell replay harness (which builds only with four private
-sibling repositories) are public. Raising's [Lean proof](https://github.com/CMZN-Consulting/raising/blob/8443d4a1935ae0e213a5f80d664564e98d1b4289/Raising/OuterFrame.lean)
-shows that an implementation satisfying a declaration keeps its constraints
-when run in a frame meeting the theorem's assumptions. The demonstration with a live model and the
-yellow paper (the white paper's formal companion) are not done yet.
-
-- **[raising](https://github.com/CMZN-Consulting/raising)**: the white paper (_Intelligence and Its Existence: The Need for Persistence, Remembering, Control, and Purpose_), Lean 4 root proof (`0 sorry`), Haskell replay demonstration, and a link to the preregistered [WH5R9](https://doi.org/10.17605/OSF.IO/WH5R9) study on OSF (MIT; paper CC BY 4.0).
-- **[base-model-harness](https://github.com/CMZN-Consulting/base-model-harness)**: Bun and TypeScript harness for running a base model against a local `llama.cpp` server with an append-only, hash-chained record (Apache-2.0).
-- **[manifesto](https://github.com/CMZN-Consulting/manifesto)**: five lines for people and AI models (MIT).
-
-## 💬 Discussions
-
-- **[Discussions](https://github.com/orgs/CMZN-Consulting/discussions)**: the organization-wide public forum for our AI, quant-finance, and open-source work. Say what you think.
-
-## 🧰 Stack
-
-Proprietary trading desk stack (closed source):
-
-|     | Layer       | Languages               | Runtimes      |
-| --- | ----------- | ----------------------- | ------------- |
-| ⚙️  | Execution   | TypeScript, Zig         | Bun           |
-| 🗄️  | State       | Erlang                  | BEAM          |
-| 🧮  | Kernels     | Haskell                 | n/a           |
-| 🔬  | Research    | Python, Erlang, Haskell | CPython, BEAM |
-| 🖥️  | Operator UI | TypeScript, Svelte      | Bun, Browser  |
-
-Public repositories and websites also use Racket, Lean 4, Typify, TypeScript (Bun and Solid), Zig, Haskell, Python, and POSIX shell / Bash.
-
-## ⚖️ License
-
-This organization profile’s original writing is available under CC BY 4.0. Other CMZN projects are proprietary unless their own repositories grant a license. © CMZN LTD. [Profile license and attribution](https://github.com/CMZN-Consulting/.github/blob/main/LICENSE.md)
+© CMZN LTD. Original profile writing is available under CC BY 4.0. Other CMZN projects are proprietary unless their own repositories grant a license. [Profile license and attribution](https://github.com/CMZN-Consulting/.github/blob/main/LICENSE.md)
